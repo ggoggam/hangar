@@ -1,8 +1,8 @@
 # Privacy policy
 
-Effective 30 October 2026.
+Effective 30 October 2026; contact address updated 11 December 2026.
 
-Hangar is an unofficial mobile client for Fly.io, made by ggoggam (ggoggam.dev@gmail.com). It isn't
+Hangar is an unofficial mobile client for Fly.io, made by ggoggam (support+hangar@ggoggam.dev). It isn't
 made by or affiliated with Fly.io. This policy covers the Hangar app for Android and iOS.
 
 ## The short version
@@ -77,4 +77,4 @@ at the top says when it last changed.
 
 ## Contact
 
-Questions about this policy: ggoggam.dev@gmail.com.
+Questions about this policy: support+hangar@ggoggam.dev.
